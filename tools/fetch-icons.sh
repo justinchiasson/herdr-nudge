@@ -20,6 +20,20 @@ KILO_COMMIT=7d977bce994af36f0edf752cb53e3aefc7aeb214
 KILO_PATH=packages/kilo-vscode/assets/icons/kilo-light.png
 KILO_URL="https://raw.githubusercontent.com/Kilo-Org/kilocode/${KILO_COMMIT}/${KILO_PATH}"
 KILO_SHA256=fa0f39f2409d31fd5e5b132fc9f533d57c879f6e22bdd0f21e250cd987b2ffeb
+KILO_DARK_PATH=packages/kilo-vscode/assets/icons/kilo-dark.png
+KILO_DARK_URL="https://raw.githubusercontent.com/Kilo-Org/kilocode/${KILO_COMMIT}/${KILO_DARK_PATH}"
+KILO_DARK_SHA256=fa6334f8b85fd14fbd9a28d4e72eb245e4dd93c77281fab90d9c7de00b676724
+
+# The same file omp.sh serves as its favicon.
+OMP_COMMIT=67e3ac158b31c811b126d7e0e201ce62c60001b7
+OMP_PATH=packages/collab-web/public/favicon-512x512.png
+OMP_URL="https://raw.githubusercontent.com/can1357/oh-my-pi/${OMP_COMMIT}/${OMP_PATH}"
+OMP_SHA256=5c164109c9b19ca5a03e1e4ab22e7ce2fabeebe87190d10e39375221f8391764
+
+MAKI_COMMIT=4c0dbbb139e30a75c1682a18a54aa2ed0ca2adbb
+MAKI_PATH=site/android-chrome-512x512.png
+MAKI_URL="https://raw.githubusercontent.com/tontinton/maki/${MAKI_COMMIT}/${MAKI_PATH}"
+MAKI_SHA256=6a87d145e2bf304ecd6050abb168d6007672163285d30b1ac4c9b8dc7d61b56f
 
 XAI_URL="https://data.x.ai/logos/SpaceXAI_Grok_Assets.zip"
 XAI_SHA256=db9129acd4efc4c2202d25afe31b70281a79f8507f75520ab5e6b3356895a7e9
@@ -93,8 +107,14 @@ fi
 check_hash "$work/lobe.tgz" "$LOBE_SHA256" "LobeHub $LOBE_VERSION"
 tar -xzf "$work/lobe.tgz" -C "$work"
 
-curl -fLSs -o "$work/kilo.png" "$KILO_URL" || die "could not download $KILO_URL"
-check_hash "$work/kilo.png" "$KILO_SHA256" "Kilo $KILO_PATH"
+fetch() {
+    curl -fLSs -o "$1" "$2" || die "could not download $2"
+    check_hash "$1" "$3" "$4"
+}
+fetch "$work/kilo.png" "$KILO_URL" "$KILO_SHA256" "Kilo $KILO_PATH"
+fetch "$work/kilo-dark.png" "$KILO_DARK_URL" "$KILO_DARK_SHA256" "Kilo $KILO_DARK_PATH"
+fetch "$work/omp.png" "$OMP_URL" "$OMP_SHA256" "oh-my-pi $OMP_PATH"
+fetch "$work/maki.png" "$MAKI_URL" "$MAKI_SHA256" "Maki $MAKI_PATH"
 
 check_hash "$xai_zip" "$XAI_SHA256" "xAI logo pack"
 unzip -q "$xai_zip" -d "$work/xai"
@@ -113,8 +133,16 @@ echo "$LOBE_MAP" | while read -r label light dark; do
     fi
 done
 
-# An opaque tile, so it reads on either background.
+# Kilo's letters are cut out of the tile, not white, so they take the
+# banner's colour. The black tile is for a light banner, the white one for
+# a dark banner.
 cp "$work/kilo.png" "$new/kilo.png"
+cp "$work/kilo-dark.png" "$new/dark/kilo.png"
+# A dark tile with only its corners transparent.
+cp "$work/omp.png" "$new/omp.png"
+# White rice and a black roll, both outlined, so either background loses
+# only part of it. Maki has no second version for dark mode.
+cp "$work/maki.png" "$new/maki.png"
 # xAI names these by the logo's colour: Dark is the black one, for a light
 # background.
 cp "$xai/Grok_Logomark_Dark.png" "$new/grok.png"

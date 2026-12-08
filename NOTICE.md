@@ -53,12 +53,15 @@ from its `light/` directory and the dark file from `dark/`.
 | `assets/agents/dark/grok.png` | Grok | xAI | xAI's logo pack, `Grok_Logomark_Light.png` (see below) | `359056ee8983cfa0ba7e72795078c7c0ddf6c5d7a1870401ab960ed4f9df9e53` |
 | `assets/agents/hermes.png` | Hermes Agent | Nous Research, Inc. | `light/hermesagent.png` | `a4eacd7022af9551688a573cb2cccc5baa3ceb5fcb22728658ce444ef7449567` |
 | `assets/agents/dark/hermes.png` | Hermes Agent | Nous Research, Inc. | `dark/hermesagent.png` | `c4e083a6ddda25f3ffbc74a4754cef020677f73ed324ec46a4c801e1f472767d` |
-| `assets/agents/kilo.png` | Kilo | Kilo Code | Kilo's repository (see below) | `fa0f39f2409d31fd5e5b132fc9f533d57c879f6e22bdd0f21e250cd987b2ffeb` |
+| `assets/agents/kilo.png` | Kilo | Kilo Code | Kilo's repository, `kilo-light.png` (see below) | `fa0f39f2409d31fd5e5b132fc9f533d57c879f6e22bdd0f21e250cd987b2ffeb` |
+| `assets/agents/dark/kilo.png` | Kilo | Kilo Code | Kilo's repository, `kilo-dark.png` (see below) | `fa6334f8b85fd14fbd9a28d4e72eb245e4dd93c77281fab90d9c7de00b676724` |
 | `assets/agents/kimi.png` | Kimi Code | Moonshot AI | `light/kimi.png` | `ae68c5f479c6b92bc79f56172f2bb789c50e46c69def7a443209555086acddc3` |
 | `assets/agents/dark/kimi.png` | Kimi Code | Moonshot AI | `dark/kimi.png` | `373db4703eb8b6e5a2e165c49708bb567ef29bb210f63ee8216f5c9ee1cb66ba` |
 | `assets/agents/kiro.png` | Kiro | Amazon.com, Inc. or its affiliates | `light/kiro-color.png` | `98922033d598cf8eb280c0deb7088ecd04608517909d7e15e1f5c1ba5a22896b` |
+| `assets/agents/maki.png` | Maki | Tony Solomonik | Maki's repository (see below) | `6a87d145e2bf304ecd6050abb168d6007672163285d30b1ac4c9b8dc7d61b56f` |
 | `assets/agents/mastracode.png` | Mastra Code | Kepler Software, Inc. (Mastra) | `light/mastra.png` | `0633fa9ee8f1735034f780916c11520e941b82d4fa205499b018354ecbd5a813` |
 | `assets/agents/dark/mastracode.png` | Mastra Code | Kepler Software, Inc. (Mastra) | `dark/mastra.png` | `b9da24be9a982232596bc15b0cafcfc841134194eedafa5181e0a88d723fad1e` |
+| `assets/agents/omp.png` | oh-my-pi | Stencil Labs, Inc. | oh-my-pi's repository (see below) | `5c164109c9b19ca5a03e1e4ab22e7ce2fabeebe87190d10e39375221f8391764` |
 | `assets/agents/opencode.png` | opencode | Anomaly Innovations, Inc. | `light/opencode.png` | `8dd736cfa2628863a6e008a134d2094da69727d7359caca5bd05fe322ab13905` |
 | `assets/agents/dark/opencode.png` | opencode | Anomaly Innovations, Inc. | `dark/opencode.png` | `017ff9bc277303d042baa12017be114f876b045260603528f5a7beedfdd6c714` |
 | `assets/agents/pi.png` | pi | the pi project (pi.dev) | `light/pi.png` | `debf685b16716a4df4b212185c58416cf6a1eecfec7a8b69f4f9421e7e707b48` |
@@ -72,11 +75,22 @@ from its `light/` directory and the dark file from `dark/`.
 `db9129acd4efc4c2202d25afe31b70281a79f8507f75520ab5e6b3356895a7e9`), linked from
 <https://x.ai/legal/brand-guidelines>, used as provided there.
 
-**Kilo:** `packages/kilo-vscode/assets/icons/kilo-light.png` from
+**Kilo:** `kilo-light.png` and `kilo-dark.png` in
+`packages/kilo-vscode/assets/icons/` from
 <https://github.com/Kilo-Org/kilocode> at commit
-`7d977bce994af36f0edf752cb53e3aefc7aeb214`, one of the logos Kilo's
+`7d977bce994af36f0edf752cb53e3aefc7aeb214`, logos Kilo's
 [ecosystem page](https://kilo.ai/docs/contributing/ecosystem) invites others
 to use from its open-source repositories.
+
+**Maki:** `site/android-chrome-512x512.png` from
+<https://github.com/tontinton/maki> at commit
+`4c0dbbb139e30a75c1682a18a54aa2ed0ca2adbb`, the same file
+<https://maki.sh> serves as its icon. MIT licence below.
+
+**oh-my-pi:** `packages/collab-web/public/favicon-512x512.png` from
+<https://github.com/can1357/oh-my-pi> at commit
+`67e3ac158b31c811b126d7e0e201ce62c60001b7`, the same file
+<https://omp.sh> serves as its icon. MIT licence below.
 
 ### LobeHub's licence
 
@@ -89,6 +103,65 @@ licence file; this text is from
 MIT License
 
 Copyright (c) 2023 LobeHub
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+### Maki's and oh-my-pi's licences
+
+As with LobeHub's, these cover the files, not the marks. Each is the
+repository's `LICENSE` at the commit named above.
+
+Maki:
+
+```
+MIT License
+
+Copyright (c) 2026 Tony Solomonik
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+oh-my-pi:
+
+```
+MIT License
+
+Copyright (c) 2025 Mario Zechner
+Copyright (c) 2025-2026 Can Bölük
+Copyright (c) 2026 Stencil Labs, Inc.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
